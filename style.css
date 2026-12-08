@@ -42,6 +42,16 @@ main {
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
+/* Nur der Kopfbereich der Startseite wird auf Desktop randlos. */
+@media (min-width: 769px) {
+    .home-page .alles > header,
+    .home-page .alles > .primary-nav {
+        margin-left: -15px;
+        margin-right: -15px;
+        width: calc(100% + 30px);
+    }
+}
+
 .center-content {
     text-align: center;
 }

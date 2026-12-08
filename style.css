@@ -112,6 +112,21 @@ header p {
     color: #F5F5F5;
 }
 
+/* Tablet: genug Platz für den Restaurantnamen zwischen den Bildern. */
+@media (min-width: 769px) and (max-width: 1023px) {
+    header img.header-imageleft,
+    header img.header-imageright {
+        width: clamp(180px, 25vw, 275px);
+        min-width: 0;
+        flex-shrink: 0;
+    }
+    header .text-content {
+        min-width: 0;
+        padding: 25px 12px;
+        overflow-wrap: anywhere;
+    }
+}
+
 /* Allgemeine Abschnitte */
 section {
     margin-bottom: 40px;

@@ -9,7 +9,7 @@
 	<meta property="og:image" content="zumloewenlogo.png">
 
 		<title>Ristorante Pizzeria Zum Löwen</title>
-		<link rel="stylesheet" href="style.css?v=20261208-audit">
+		<link rel="stylesheet" href="style.css?v=20261208-gallery-click">
 		<link rel="icon" href="assets/img/favicon-96.png" type="image/png">
 </head>
 <body class="home-page">
@@ -76,11 +76,7 @@ Sie planen eine Feier? Sprechen Sie uns einfach an, gemeinsam finden wir das Pas
             <img src="kammienzimmer.jpg" alt="kammienzimmer" width="2016" height="1512" loading="eager" decoding="async" fetchpriority="low">
             <img src="assets/img/kammienzimmervorne-large.webp" srcset="assets/img/kammienzimmervorne-small.webp 800w, assets/img/kammienzimmervorne-large.webp 1448w" sizes="(max-width: 768px) 100vw, 900px" alt="kammienzimmer" width="1448" height="1086" loading="eager" decoding="async" fetchpriority="low">
         </div>
-    </div>
-    <div class="gallery-controls" hidden>
-        <button type="button" data-gallery-prev aria-controls="restaurant-slides">Vorheriges Bild</button>
-        <button type="button" data-gallery-toggle aria-controls="restaurant-slides">Bildwechsel pausieren</button>
-        <button type="button" data-gallery-next aria-controls="restaurant-slides">Nächstes Bild</button>
+        <button type="button" class="gallery-toggle" aria-label="Bildwechsel pausieren" aria-controls="restaurant-slides" hidden></button>
     </div>
 </section>
 <!-- Speisekarte -->
@@ -185,7 +181,7 @@ Sie planen eine Feier? Sprechen Sie uns einfach an, gemeinsam finden wir das Pas
         });
     })();
 </script>
-<script src="gallery.js?v=20261208" defer></script>
+<script src="gallery.js?v=20261208-click" defer></script>
 <script src="scroll-top.js" defer></script>
 <script src="translations-en.js?v=20261208-audit" defer></script>
 <script src="translations-it.js?v=20261208-audit" defer></script>

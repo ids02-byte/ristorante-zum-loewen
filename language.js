@@ -13,6 +13,8 @@
     };
     const l = labels[language];
     document.documentElement.lang = language;
+    const navigationLabels = { de: 'Hauptnavigation', en: 'Main navigation', it: 'Navigazione principale' };
+    document.querySelectorAll('.primary-nav').forEach(nav => nav.setAttribute('aria-label', navigationLabels[language]));
     if (select) {
         select.value = language;
         const code = document.querySelector('.language-switch-code');
@@ -133,7 +135,10 @@
         up.setAttribute('aria-label', text);
     }
     const preview = document.querySelector('.map-preview-image');
-    if (preview) preview.alt = l.preview;
+    if (preview) {
+        preview.alt = l.preview;
+        if (language !== 'de') preview.src = 'standort-vorschau-' + language + '.svg';
+    }
     // Das bestehende Maps-Skript erzeugt das iFrame erst nach Einwilligung.
     const target = document.getElementById('map-consent-frame');
     if (target) {

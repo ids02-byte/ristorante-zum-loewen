@@ -44,6 +44,9 @@ main {
 
 /* Nur der Kopfbereich der Startseite wird auf Desktop randlos. */
 @media (min-width: 769px) {
+    .home-page .alles {
+        padding-top: 0;
+    }
     .home-page .alles > header,
     .home-page .alles > .primary-nav {
         margin-left: -15px;

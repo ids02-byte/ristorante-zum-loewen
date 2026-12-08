@@ -511,6 +511,16 @@ footer a:hover,
     padding-left: 25px;
 }
 
+/* Sprungziel unter der Sticky-Navigation sichtbar halten (74/54 px + Abstand). */
+#google-maps {
+    scroll-margin-top: 86px;
+}
+@media (max-width: 600px) {
+    #google-maps {
+        scroll-margin-top: 66px;
+    }
+}
+
 /* Telefonbutton unten rechts */
 .phone-float {
     display: none;

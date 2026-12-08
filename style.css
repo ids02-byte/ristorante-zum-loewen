@@ -270,6 +270,50 @@ section p {
     }
 }
 
+/* Galerie: manuelle Navigation und zugängliche Bewegungseinstellungen. */
+.slider .slides.is-controlled {
+    animation: none;
+    width: 100%;
+    transform: none;
+}
+.slider .slides.is-controlled img {
+    width: 100%;
+    flex: 0 0 100%;
+}
+.slider .slides.is-controlled img[hidden],
+.gallery-controls[hidden],
+.gallery-controls button[hidden] {
+    display: none !important;
+}
+.gallery-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+.gallery-controls button {
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--red);
+    background: var(--cream);
+    color: var(--red);
+    font: inherit;
+    cursor: pointer;
+}
+.gallery-controls button:focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .slides:not(.is-controlled) {
+        animation: none;
+        width: 100%;
+        flex-direction: column;
+    }
+    .slides:not(.is-controlled) img { width: 100%; }
+}
+
 /* Speisekarten-Startbereich */
 #speisekarte {
     background-color: var(--cream);

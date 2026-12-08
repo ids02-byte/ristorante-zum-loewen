@@ -68,7 +68,7 @@ bei uns im Ristorante Pizzeria Zum Löwen finden Sie den passenden Rahmen für u
 Mit gemütlichen Räumlichkeiten, einem separaten Festsaal und unserer italienischen Küche sorgen wir als Familie De Salvo dafür,	dass Sie Ihre Feier in vollen Zügen genießen können.<br>
 Sie planen eine Feier? Sprechen Sie uns einfach an, gemeinsam finden wir das Passende für Ihren Anlass.</p>
     <div class="slider">
-        <div class="slides">
+        <div class="slides" id="restaurant-slides">
             <img src="assets/img/terasse2-large.webp" srcset="assets/img/terasse2-small.webp 800w, assets/img/terasse2-large.webp 1800w" sizes="(max-width: 768px) 100vw, 900px" alt="Restaurant Ausenbereich" width="1800" height="832" loading="eager" decoding="async" fetchpriority="low">
 			<img src="assets/img/terasse1-large.webp" srcset="assets/img/terasse1-small.webp 800w, assets/img/terasse1-large.webp 1800w" sizes="(max-width: 768px) 100vw, 900px" alt="Restaurant Ausenbereich" width="1800" height="1350" loading="eager" decoding="async" fetchpriority="low">
             <img src="assets/img/guenezimmer-large.webp" srcset="assets/img/guenezimmer-small.webp 800w, assets/img/guenezimmer-large.webp 1800w" sizes="(max-width: 768px) 100vw, 900px" alt="Grünesaal" width="1800" height="1350" loading="eager" decoding="async" fetchpriority="low">
@@ -76,6 +76,11 @@ Sie planen eine Feier? Sprechen Sie uns einfach an, gemeinsam finden wir das Pas
             <img src="kammienzimmer.jpg" alt="kammienzimmer" width="2016" height="1512" loading="eager" decoding="async" fetchpriority="low">
             <img src="assets/img/kammienzimmervorne-large.webp" srcset="assets/img/kammienzimmervorne-small.webp 800w, assets/img/kammienzimmervorne-large.webp 1448w" sizes="(max-width: 768px) 100vw, 900px" alt="kammienzimmer" width="1448" height="1086" loading="eager" decoding="async" fetchpriority="low">
         </div>
+    </div>
+    <div class="gallery-controls" hidden>
+        <button type="button" data-gallery-prev aria-controls="restaurant-slides">Vorheriges Bild</button>
+        <button type="button" data-gallery-toggle aria-controls="restaurant-slides">Bildwechsel pausieren</button>
+        <button type="button" data-gallery-next aria-controls="restaurant-slides">Nächstes Bild</button>
     </div>
 </section>
 <!-- Speisekarte -->
@@ -180,6 +185,7 @@ Sie planen eine Feier? Sprechen Sie uns einfach an, gemeinsam finden wir das Pas
         });
     })();
 </script>
+<script src="gallery.js?v=20261208" defer></script>
 <script src="scroll-top.js" defer></script>
 <script src="translations-en.js" defer></script>
 <script src="translations-it.js" defer></script>

@@ -42,6 +42,19 @@ main {
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
+/* Nur der Kopfbereich der Startseite wird auf Desktop randlos. */
+@media (min-width: 769px) {
+    .home-page .alles {
+        padding-top: 0;
+    }
+    .home-page .alles > header,
+    .home-page .alles > .primary-nav {
+        margin-left: -15px;
+        margin-right: -15px;
+        width: calc(100% + 30px);
+    }
+}
+
 .center-content {
     text-align: center;
 }
@@ -110,6 +123,21 @@ header p {
     font-size: clamp(0.95rem, 1.25vw, 1.15rem);
     margin-top: 10px;
     color: #F5F5F5;
+}
+
+/* Tablet: genug Platz für den Restaurantnamen zwischen den Bildern. */
+@media (min-width: 769px) and (max-width: 1023px) {
+    header img.header-imageleft,
+    header img.header-imageright {
+        width: clamp(180px, 25vw, 275px);
+        min-width: 0;
+        flex-shrink: 0;
+    }
+    header .text-content {
+        min-width: 0;
+        padding: 25px 12px;
+        overflow-wrap: anywhere;
+    }
 }
 
 /* Allgemeine Abschnitte */
@@ -553,6 +581,16 @@ footer a:hover,
 
 .legal-section ul {
     padding-left: 25px;
+}
+
+/* Sprungziel unter der Sticky-Navigation sichtbar halten (74/54 px + Abstand). */
+#google-maps {
+    scroll-margin-top: 86px;
+}
+@media (max-width: 600px) {
+    #google-maps {
+        scroll-margin-top: 66px;
+    }
 }
 
 /* Telefonbutton unten rechts */
